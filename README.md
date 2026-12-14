@@ -1,31 +1,33 @@
-# Astro Starter Kit: Minimal
+# Personal Portfolio Website
 
-```sh
-pnpm create astro@latest -- --template minimal
-```
+Welcome to the my personal portfolio website project! This is a rewrite of my original portfolio website using Astro. 
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+This website serves as my portoflio, as well as a demonstration of my skills in web development.
 
-## 🚀 Project Structure
+If you've gotten to this GitHub repository and read this far: **Thank you!** 
 
-Inside of your Astro project, you'll see the following folders and files:
+Your interest in my work encourages me to do and learn more!
+
+## Project Structure
+
+|Directory|Description|
+|:---|:---|
+|components|Resuable Astro component library using Tailwind.css|
+|layouts|Layout templates using Astro components|
+|pages|Required by Astro, contains all routes and the route structure|
+|styles|Global custom styles for the project|
 
 ```text
 /
 ├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+└── src/
+    ├── components/
+    ├── layouts/
+    ├── pages/
+    └── styles/
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
+## Commands
 
 All commands are run from the root of the project, from a terminal:
 
@@ -37,7 +39,3 @@ All commands are run from the root of the project, from a terminal:
 | `pnpm preview`         | Preview your build locally, before deploying     |
 | `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `pnpm astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
