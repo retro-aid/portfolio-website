@@ -8,6 +8,8 @@ If you've gotten to this GitHub repository and read this far: **Thank you!**
 
 Your interest in my work encourages me to do and learn more!
 
+Contact me via email: [aidananderson167@gmail.com](mailto:aidananderson167@gmail.com)
+
 ## Project Structure
 
 |Directory|Description|
